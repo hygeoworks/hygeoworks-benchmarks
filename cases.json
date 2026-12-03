@@ -1,10 +1,10 @@
 {
  "meta": {
   "product": "HyGeoWorks Desktop",
-  "version": "1.0.11",
-  "run_date": "2026-12-02",
+  "version": "1.0.12",
+  "run_date": "2026-12-03",
   "executable": "hydro.exe (release build, run without a licence: trial evaluation)",
-  "executable_sha256": "8dbaf6c119ded466542e8cce51dad46bef46ba4f488a2fcb0a91aefb4d01f9b1",
+  "executable_sha256": "a4f8618b219749f3f9d58389486c0880107417af3b1de55977ad6058863cf298",
   "command": "hydro verify-benchmarks --include-slow",
   "summary": {
    "total": 69,
