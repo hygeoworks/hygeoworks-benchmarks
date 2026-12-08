@@ -1,6 +1,6 @@
 # Items not included in automatic acceptance
 
-Each item below was examined but is not counted among the 69 automatically judged cases; the reason is given so that no tolerance is widened to make a case pass.
+Each item below was examined but is not counted among the 73 automatically judged cases; the reason is given so that no tolerance is widened to make a case pass.
 
 | Item | Reason |
 | :--- | :--- |

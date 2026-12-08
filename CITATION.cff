@@ -6,7 +6,7 @@ authors:
   - name: "Ascend Neural, LLC (HyGeoWorks)"
     alias: "HyGeoWorks"
     website: "https://hygeoworks.com/en/"
-abstract: "69 verification cases for the HyGeoWorks Desktop calculation core (hydrology, culverts, energy dissipation and debris flow, detention and site water retention, slope stability, retaining walls including MSE walls and gabions, check dams, bearing capacity, 2D flood inundation, coordinate transformation, the project-file workflow, and two independently implemented liquefaction and pile examples), each with its published reference value and source, the target actually checked, tolerance, computed value and result. Literature misprints are documented in ERRATA.md instead of widening the tolerance."
+abstract: "73 verification cases for the HyGeoWorks Desktop calculation core (hydrology, culverts, energy dissipation and debris flow, detention and site water retention, slope stability, retaining walls including MSE walls and gabions, check dams, bearing capacity, 2D flood inundation, coordinate transformation, the project-file workflow, and two independently implemented liquefaction and pile examples), each with its published reference value and source, the target actually checked, tolerance, computed value and result. Literature misprints are documented in ERRATA.md instead of widening the tolerance."
 keywords:
   - civil engineering
   - geotechnical engineering
@@ -41,6 +41,6 @@ identifiers:
     value: "https://hygeoworks.com/ja/benchmarks/"
     description: "Verification page (Japanese)"
 repository-code: "https://github.com/hygeoworks/hygeoworks-benchmarks"
-version: "1.0.14"
-date-released: "2026-12-05"
+version: "1.0.15"
+date-released: "2026-12-08"
 license: CC-BY-4.0
